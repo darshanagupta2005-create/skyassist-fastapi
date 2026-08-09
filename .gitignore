@@ -1,0 +1,22 @@
+# Environment Variables & Secrets (CRITICAL)
+.env
+*.env
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+*.swp
+
+# OS Junk Files
+.DS_Store
+Thumbs.db
